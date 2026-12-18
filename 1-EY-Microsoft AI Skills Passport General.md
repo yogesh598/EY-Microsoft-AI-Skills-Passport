@@ -1,4 +1,4 @@
-## Introduction
+## Introduction to AI
 <img width="959" height="428" alt="image" src="https://github.com/user-attachments/assets/7d794efb-82ec-4676-9298-defc0ff8bd9c" /> <br>
 <img width="959" height="434" alt="image" src="https://github.com/user-attachments/assets/0deba66e-b854-4582-8a7d-8467c8eb12ac" /> <br>
 <img width="959" height="428" alt="image" src="https://github.com/user-attachments/assets/479b1ae5-8d37-4425-ba68-5e2620b4e90c" /> <br>
@@ -26,5 +26,48 @@
 <img width="958" height="434" alt="image" src="https://github.com/user-attachments/assets/aa9cf2d4-9c10-4376-a9e6-e4c391546f78" /> <br>
 
 ### Expert Systems
-<img width="959" height="431" alt="image" src="https://github.com/user-attachments/assets/6879f844-8d7a-4788-a6e4-b539cf30992e" />
+<img width="959" height="431" alt="image" src="https://github.com/user-attachments/assets/6879f844-8d7a-4788-a6e4-b539cf30992e" /> <br>
+
+### Neural Networks
+<img width="958" height="350" alt="image" src="https://github.com/user-attachments/assets/ed17a172-9196-416a-91e7-58769f57e9f6" />
+<img width="959" height="435" alt="image" src="https://github.com/user-attachments/assets/64705632-8065-4faa-b60d-3e6e8d6c9806" />
+<img width="959" height="373" alt="image" src="https://github.com/user-attachments/assets/1159d4d1-cc4a-4292-b84d-f46c58698779" />
+<img width="959" height="374" alt="image" src="https://github.com/user-attachments/assets/64a48716-3cf9-4f27-a818-df5a3c54cc8f" /> <br>
+
+### Deep Learning 
+<img width="959" height="230" alt="image" src="https://github.com/user-attachments/assets/69401d99-e389-468e-80d5-aa2f22b59ffe" />
+<img width="959" height="278" alt="image" src="https://github.com/user-attachments/assets/82006901-b169-4695-aee4-bbdc63f40e50" /> <br>
+
+### Natural Language Processing (NLP)
+<img width="959" height="431" alt="image" src="https://github.com/user-attachments/assets/21801b98-8b45-4f08-94cf-5955b53f1883" />
+<img width="959" height="385" alt="image" src="https://github.com/user-attachments/assets/027ed5d1-b467-4a21-a002-71db557da0ed" />
+
+<img width="959" height="430" alt="image" src="https://github.com/user-attachments/assets/9e75dde1-c3c0-4a37-806a-b0d86fb5b22a" />
+<img width="959" height="304" alt="image" src="https://github.com/user-attachments/assets/150d82a8-8260-4d7d-8f9e-de6be7e6675e" />
+
+<img width="959" height="331" alt="image" src="https://github.com/user-attachments/assets/66ab6aa8-eb8f-4953-ac47-a9a4991f3723" />
+<img width="959" height="319" alt="image" src="https://github.com/user-attachments/assets/e15c0274-96e0-49ec-b92e-b569568ba71a" />
+
+<img width="959" height="315" alt="image" src="https://github.com/user-attachments/assets/65aeaa8a-1d32-474e-b6d0-a0a2cc937850" />
+<img width="959" height="336" alt="image" src="https://github.com/user-attachments/assets/cf09096b-d74f-43d0-93f2-b3cbc37973c0" />
+
+<img width="959" height="315" alt="image" src="https://github.com/user-attachments/assets/7db268f9-bf18-4a82-8422-421d817abc57" />
+<img width="959" height="315" alt="image" src="https://github.com/user-attachments/assets/6838c4a5-5ada-472c-9376-c61b7b9d0015" />
+
+<img width="959" height="309" alt="image" src="https://github.com/user-attachments/assets/fc18ca49-f335-429b-9285-753f6f8a4882" />
+<img width="959" height="315" alt="image" src="https://github.com/user-attachments/assets/136686bb-70c2-4ad0-8f23-df857009f5fb" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
